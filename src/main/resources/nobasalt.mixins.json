@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "iroak.nobasalt.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"ExampleMixin",
+		"BasaltRotationMixin",
+		"BasaltSoundMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
